@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini Dashboard DHT11</title>
+    <link rel="stylesheet" href="/static/css/dashboard.css">
+</head>
+<body>
+    <h1>Mini Dashboard IoT</h1>
+    <div class="cards">
+        <div class="card" id="temp-card">
+            <h2>Température</h2>
+            <p id="temp-value">-- °C</p>
+            <p id="temp-time">--</p>
+            <button onclick="location.href='/graph_temp/'">Voir graphe température</button>
+        </div>
+        <div class="card" id="hum-card">
+            <h2>Humidité</h2>
+            <p id="hum-value">-- %</p>
+            <p id="hum-time">--</p>
+            <button onclick="location.href='/graph_hum/'">Voir graphe humidité</button>
+        </div>
+    </div>
+
+    <script src="/static/js/dashboard.js"></script>
+</body>
+</html>
